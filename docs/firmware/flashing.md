@@ -30,7 +30,7 @@ Example for ESP32-C3:
 
 ```bash
 esptool.py --chip esp32c3 --port /dev/ttyACM0 \
-  write_flash 0x0 NRSuite-1.0.0-beta.3.2.0-esp32c3.bin
+  write_flash 0x0 nrsuite-esp32c3.bin
 ```
 
 Replace `--chip` and the filename for your board.

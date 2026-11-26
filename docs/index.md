@@ -25,8 +25,8 @@ firmware**.
 ## Current release line
 
 ```text
-Android:  1.0.0-beta.3.2.0
-Firmware: 1.0.0-beta.3.2.0
+Android:  1.0.0
+Firmware: 1.0.0
 Protocol: 1.0 / proto_minor 2, non-mesh
 ```
 
