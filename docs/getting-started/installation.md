@@ -18,7 +18,7 @@
 Use the matching firmware release:
 
 ```text
-1.0.0
+1.0.1
 ```
 
 Download it from:
